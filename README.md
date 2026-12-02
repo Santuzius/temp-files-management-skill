@@ -2,7 +2,7 @@
 
 An agent skill that keeps scratch work in a project tidy. Scratch files, logs, one-off scripts and their outputs go into a git-ignored `temp/` folder: disposable files at its top level, anything worth keeping in a folder named by date and purpose, and source documents with their text extractions in `temp/sources/`. The skill includes a small script that extracts PDF text with page markers, so pages can be cited later.
 
-Written for Claude Code; the `SKILL.md` format is also read by other agents. The companion skill [sci-text-review](https://github.com/Santuzius/sci-text-review-skill) reads its source texts from `temp/sources/`.
+Written for Claude Code; the `SKILL.md` format is also read by other agents. The companion skill [sci-text-writing](https://github.com/Santuzius/sci-text-writing-skill) reads its source texts from `temp/sources/`.
 
 ## Contents
 
